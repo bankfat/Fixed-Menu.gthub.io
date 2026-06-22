@@ -1,0 +1,17 @@
+*{
+  margin: 0;   
+}
+.g1{
+    background-color: rgb(0, 138, 252);
+    width: 100%;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     gap: 70px;
+}
+.g1 p{
+   color: #ffffff;
+   font-weight: bold;
+   font-size: 20px;
+}
